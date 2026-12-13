@@ -1,0 +1,12 @@
+# Your own run results stay local. Keep only the template.
+results/*
+!results/results_template.csv
+!results/.gitkeep
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
